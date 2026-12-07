@@ -436,7 +436,6 @@ function detectSessionJs(intentos = 0) {
       
         $.getScript("js/session.js")
         .done(function () {
-          console.log("El session.js cargó correctamente.");
           DOMContentLoadedPOSTA_carrito();
           
         })
