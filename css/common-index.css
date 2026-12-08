@@ -199,6 +199,12 @@
 }
 /*Menu pop up USUARIO*/
 
+
+#cboxLoadedContent h2 {    text-align: center;
+    color: #333;
+    font-weight: lighter;margin-top:0!important;}
+
+
 @media (min-width: 768px) {
       /* 🔥 Forzar el contenedor principal en horizontal */
   .ast-left-sidebar #content,

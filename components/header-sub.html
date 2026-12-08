@@ -44,36 +44,56 @@
                 </div>
               </div>
               <div class="top-extras">
-                <div class="billing">
-                  <div class="ast-woo-mini-cart-wrapper ast-woo-mini-cart-dir bottom left">
-                    <div class="ast-site-header-cart ast-menu-cart-with-border  ast-menu-cart-outline">
-                      <div class="ast-site-header-cart-li ">
-                        <a href="carrito.html"
-                          class="cart-container ast-cart-desktop-position- ast-cart-mobile-position- ast-cart-tablet-position-"
-                          aria-label="View Shopping Cart, empty"><span class="ast-woo-header-cart-info-wrap">
-                            Carrito/<span class="ast-woo-header-cart-total"><span
-                                class="woocommerce-Price-amount amount"><bdi><span
-                                    class="woocommerce-Price-currencySymbol" translate="no">$</span>
-                                  <span id="AccumulatedPriceItems">0</span></bdi>
-                              </span>
-                            </span>
-                          </span>
-                          <div class="ast-cart-menu-wrap">
-                            <span>
-                              <img src="images/shopping- cart-icon.png" alt="user" height="4vh">
-                              <span class="ast-count-text">0</span>
-                            </span>
-                          </div>
-                        </a>
-                      </div>
-                      <div class="ast-site-header-cart-data">
-                        <div class="widget woocommerce widget_shopping_cart">
-                          <div class="widget_shopping_cart_content"></div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+												<div class="billing">
+													<div
+														class="ast-woo-mini-cart-wrapper ast-woo-mini-cart-dir bottom left">
+<div class="ast-site-header-cart ast-menu-cart-with-border ast-menu-cart-outline">
+  <div class="ast-site-header-cart-li">
+    <a href="carrito.html"
+      class="cart-container ast-cart-desktop-position- ast-cart-mobile-position- ast-cart-tablet-position-"
+      aria-label="View Shopping Cart">
+      <span class="ast-woo-header-cart-info-wrap">
+        Carrito/<span class="ast-woo-header-cart-total">
+          <span class="woocommerce-Price-amount amount">
+            <bdi>
+              <span class="woocommerce-Price-currencySymbol" translate="no">$</span>
+              <span id="AccumulatedPriceItems">0</span>
+            </bdi>
+          </span>
+        </span>
+      </span>
+      <div class="ast-cart-menu-wrap">
+        <span>
+          <img src="images/shopping- cart-icon.png" alt="carrito" style="height: 22px; width: auto;">
+          <span class="ast-count-text">0</span>
+        </span>
+      </div>
+    </a>
+  </div>
+
+  <!-- MODAL DESPLEGABLE ÚNICO (hijo directo de .ast-site-header-cart) -->
+  <div class="ast-site-header-cart-data">
+    <div class="widget woocommerce widget_shopping_cart">
+      <div class="widget_shopping_cart_content">
+        <ul class="woocommerce-mini-cart cart_list product_list_widget" id="astMiniCartList"></ul>
+
+        <p class="woocommerce-mini-cart__total total" id="astMiniCartTotalWrap">
+          <strong>Subtotal:</strong>
+          <span class="woocommerce-Price-amount amount">
+            <bdi><span class="woocommerce-Price-currencySymbol" translate="no" dir="auto">$</span><span id="astMiniCartSubtotal">0</span></bdi>
+          </span>
+        </p>
+
+        <p class="woocommerce-mini-cart__buttons buttons" id="astMiniCartButtons">
+          <a href="carrito.html" class="button wc-forward">Ver carrito</a>
+          <a href="finish-sell-without-user.html" class="button checkout wc-forward">Finalizar compra</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+													</div>
+												</div>
                <span class="username">
   <a href="#" id="btnAbrirLoginModal"
     class="btn-ingresar-header phoen-login-signup-popup-open cboxElement"><img data-lazyloaded="1"

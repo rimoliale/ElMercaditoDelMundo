@@ -12,7 +12,7 @@
                 <div id="cboxMiddleLeft" style="float: left; height: 70vh;"></div>
                 <div id="cboxContent" style="float: left; width: 633px; height: 70vh;">
                     <div id="cboxLoadedContent" style="width: 603px; overflow: auto; height: 60vh;">
-                        <div id="phoen_login_data">
+                        <div id="phoen_login_data" style="position: relative;top: -3vh;">
                             <div class="woocommerce">
 
                                 <!-- MODAL LOGIN -->
@@ -21,7 +21,8 @@
                                     <div class="col">
 
                                             <img id="login-img-logo" src="/images/Logo-1-Principal.png">
-                                        <h2><span id="tituloModalAuth">Ingresar</span>
+                                        <h2 style="position: relative;top: -3vh;">
+                                            <span id="tituloModalAuth">Ingresar</span>
                                         </h2>
                                         <div class="modal-left">
                                             <h4>Con su red favorita</h4>
@@ -94,15 +95,25 @@
                                                 <div class="loader1" style="display:none;"><img
                                                         src="https://www.distribuidorapop.com.ar/wp-content/plugins/woocommerce-login-and-registration//assets/img/ajax-loader.gif">
                                                 </div>
-                                                <input type="submit" class="button js_login_log" name="login"
-                                                    value="Ingresar" id="login1">
 
-                                                <p class="lost_password" id="filaLostPassword">
-                                                    <a href="#">¿Olvidò su contraseña?</a>
-                                                </p>
+                                                                                                    <div class="row">                                                
+                                                    <input type="submit" class="button js_login_log" name="login"
+                                                    value="Ingresar" id="login1">
+                                                </div>
+
+                                                                                                <div class="row">
+                                                    <p class="lost_password" id="filaLostPassword">
+                                                        <a href="#">¿Olvidò su contraseña?</a>
+                                                    </p>
+                                                </div>
+
+
+
+
+
                                                 <p id="textoCambioModo">
-                                                    ¿Es nuevo en MM? <a href="#" class="phoen_signup cboxElement" id="btnAlternarRegistro">
-                                                        Registrarme</a>
+                                                    <a href="#" class="phoen_signup cboxElement" id="btnAlternarRegistro">
+                                                        Registrarse</a>
                                                 </p>
                                             </form>
                                         </div>
