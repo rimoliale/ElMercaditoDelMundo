@@ -84,6 +84,16 @@
    font-weight: bold;
   }
 
+  .woocommerce input.button{
+   color: white;
+   background-color:#87CEFF;
+   border-top-left-radius: 50px;
+   border-top-right-radius: 50px;
+   border-bottom-right-radius: 50px;
+   border-bottom-left-radius: 50px; 
+   font-weight: bold;
+  }
+
 .woocommerce.archive ul.products li a.button:hover {
     background-color: #dad8da;
     background-image: none;
@@ -99,6 +109,95 @@
 #quantity_6af198938470b{
   display: block;
 }
+
+
+
+/*Menu pop up USUARIO*/
+/* 1. Evita que la barra superior recorte el desplegable */
+/* Destrabar el corte de la barra superior */
+.ast-above-header-wrap,
+.ast-above-header,
+.ast-above-header .ast-container,
+.ast-above-header-section-wrap,
+.ast-above-header-section,
+.above-header-user-select,
+.ast-custom-html,
+.top-area,
+.top-extras,
+.user-menu-wrapper {
+  overflow: visible !important;
+}
+
+.user-menu-wrapper {
+  position: relative !important;
+  display: inline-block;
+  cursor: pointer;
+}
+
+/* Pop-up oculto por defecto */
+.user-menu-wrapper .user-actions {
+  display: block !important;
+  position: absolute !important;
+  top: calc(100% + 8px) !important;
+  right: 0 !important;
+  left: auto !important;
+  min-width: 190px !important;
+  background-color: #ffffff !important;
+  border: 1px solid #e6e6e6 !important;
+  border-radius: 6px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22) !important;
+  padding: 6px 0 !important;
+  z-index: 999999 !important;
+  text-align: left !important;
+
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transform: translateY(6px) !important;
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s !important;
+}
+
+/* Puente invisible para bajar el mouse del nombre al menú sin que se cierre */
+.user-menu-wrapper .user-actions::before {
+  content: "" !important;
+  position: absolute !important;
+  top: -12px !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 12px !important;
+}
+
+/* Se abre al apoyar el mouse encima, y se va apenas sacas el mouse */
+.user-menu-wrapper:hover .user-actions,
+.user-menu-wrapper.is-open .user-actions {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+  transform: translateY(0) !important;
+}
+
+.user-menu-wrapper .user-actions ul {
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.user-menu-wrapper .user-actions ul li {
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+}
+
+.user-menu-wrapper .user-actions ul li a {
+  display: block !important;
+  padding: 9px 16px !important;
+  color: #222222 !important;
+  font-size: 13.5px !important;
+  text-decoration: none !important;
+}
+/*Menu pop up USUARIO*/
 
 @media (min-width: 768px) {
       /* 🔥 Forzar el contenedor principal en horizontal */

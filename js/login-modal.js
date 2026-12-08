@@ -231,12 +231,10 @@ $(document).ready(function () {
   // =========================================================
   function guardarSesionYActualizarHeader(cliente) {
     if (!cliente) return;
-    sessionStorage.setItem('usuario_sesion', JSON.stringify(cliente));
-    $('#btnAbrirLoginModal').hide();
-    $('#usuarioLogueadoHeader')
-      .html(`${cliente.nombre}` + ' ' + `${cliente.apellido}`)
-     //   </strong> (<a href="#" id="btnCerrarSesionHeader">Salir</a>)`)//SALIR LOGIN OUT
-      .show();
+      sessionStorage.setItem('usuario_sesion', JSON.stringify(cliente));
+      $('#btnAbrirLoginModal').hide();
+      $('#nombreUsuarioTexto').text(cliente.nombre || cliente.email);
+      $('#usuarioLogueadoHeader').css('display', 'inline-block');
   }
 
   // Mantener sesión al navegar entre páginas

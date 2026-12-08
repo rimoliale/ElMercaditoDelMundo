@@ -164,3 +164,28 @@ $('#InfoQuienesSomos-Barra, #InfoEnvios-Barra, #InfoFormasPago-Barra, #InfoConta
 $(document).on('click', '#SubirInicio', function () {
   $('.force-visible').addClass('force-visible');
 });
+
+
+/*Menu pop up USUARIO*/
+// En tu función aplicarSesion(cliente) de login-modal.js:
+function aplicarSesion(cliente) {
+  if (!cliente) return;
+  sessionStorage.setItem('usuario_sesion', JSON.stringify(cliente));
+  $('#btnAbrirLoginModal').hide();
+  $('#nombreUsuarioTexto').text(cliente.nombre || cliente.email);
+  $('#usuarioLogueadoHeader').css('display', 'inline-block');
+}
+
+// Abrir / cerrar al tocar en celulares o fuera del menú
+$(document).on('click', '.user-name-trigger', function (e) {
+  e.stopPropagation();
+  $(this).closest('.user-menu-wrapper').toggleClass('is-open');
+});
+
+$(document).on('click', function (e) {
+  if (!$(e.target).closest('.user-menu-wrapper').length) {
+    $('.user-menu-wrapper').removeClass('is-open');
+  }
+});
+
+/*Menu pop up USUARIO*/

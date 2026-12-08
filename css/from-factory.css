@@ -39438,17 +39438,6 @@ blockquote {
   position: relative
 }
 
-.ast-button,
-.button,
-input[type=button],
-input[type=submit] {
-  border-radius: 0;
-  padding: 18px 30px;
-  border: 0;
-  box-shadow: none;
-  text-shadow: none
-}
-
 .ast-button:hover,
 .button:hover,
 input[type=button]:hover,
@@ -39542,16 +39531,6 @@ input[type=submit]:focus {
 input,
 select {
   line-height: 1
-}
-
-.ast-button,
-.ast-custom-button,
-body,
-button,
-input[type=button],
-input[type=submit],
-textarea {
-  line-height: 1.85714285714286
 }
 
 .site-title a {
@@ -48672,7 +48651,6 @@ input[type=reset]:active {
 }
 
 .plrp_logreg #cboxLoadedContent {
-  height: auto !important;
   margin: 0;
   overflow: hidden !important;
   position: relative

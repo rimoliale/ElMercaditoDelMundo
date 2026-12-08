@@ -409,9 +409,7 @@ html .elementor-menu-cart__product-price {
 	margin-right: auto;
 	margin-left: auto
 }
-.woocommerce #respond input#submit, .woocommerce a.button, .woocommerce button.button, .woocommerce input.button {
-	font-weight: 400
-}
+
 @media (min-width: 576px) {
 .header_main .elementor-row {
 	flex-direction: row
@@ -1170,10 +1168,6 @@ div.nsl-container .nsl-button-default div.nsl-button-label-container b {font-wei
 #cboxLoadedContent h4 {font-family:roboto condensed,sans-serif;font-size:16px;font-weight:normal;text-align:center;margin:0;padding:0;color:#333}
 
 #js_login, #js_signup {padding:9px 20px 20px!important}
-
-
-#login1,
-.phoen_reg {background:#fff!important;color:#fff!important}
 
 
 /* custom modal login spiner */
