@@ -54,6 +54,25 @@ const EstadoTienda = {
     const totalEl = document.getElementById('AccumulatedPriceItems');
     if (totalEl) {
       totalEl.textContent = this.obtenerTotal().toLocaleString('es-AR');
+
+
+      //CARRITO estoy y descuento
+      if ($('#Discount').length > 0) {
+        const obtenerTotal = this.obtenerCarrito().reduce(
+          (acc, item) => acc + (Number(item.precio) * Number(item.cantidad)),
+          0
+        );
+
+        const descuentoNumero = Math.round(obtenerTotal * 0.02); 
+        const descuentoFormateado = descuentoNumero.toLocaleString('es-AR');
+        $('#Discount').text('$' + descuentoFormateado);
+        $('#subtotal').text('$' + obtenerTotal);
+        $('#login-discount').text('$' + descuentoFormateado);
+        $('#shipping-discount').text('$' + descuentoFormateado);
+        $('.login-discount').text('$' + descuentoFormateado);
+        $('.shipping-discount').text('$' + descuentoFormateado);
+        $('#total').text('$' + (obtenerTotal - (descuentoFormateado * 2))); //* 2 porque justo los decuentos login y descuento son del 2%
+      }
     }
   }
 };

@@ -194,6 +194,32 @@ document.querySelector('.add_to_cart_button').addEventListener('click', function
 
     // Acá podrías llamar a tu función para agregar al carrito, ejemplo:
     //agregarAlCarrito(variationId, price);
+    const $btn = $(this);
+    const $li = $btn.closest('li');
+
+    // 1. Leer las variables desde los elementos de esa tarjeta
+    const asin = $li.find('.astra-shop-thumbnail-wrap').attr('id') || '';
+    const titulo = $li.find('.ast-woo-product-category, .woocommerce-loop-product__title').first().text().trim() || 'Producto';
+    const imagen = $li.find('img.product-img').attr('src') || 'images/Logo-1-Principal.png';
+
+    // 2. Leer el precio limpio (ej: "$ 168.252 ARS" -> 168252)
+    const precioTexto = $li.find('bdi').first().text();
+    const precioNumero = Number(precioTexto.replace(/[^0-9]/g, '')) || 0;
+
+    // 3. Guardar en sessionStorage (carrito_sesion)
+    EstadoTienda.agregarProducto({
+      id: asin || titulo,
+      titulo: titulo,
+      precio: precioNumero,
+      imagen: imagen,
+      url: asin ? `product-detail.html?asin=${encodeURIComponent(asin)}` : '#',
+      cantidad: 1
+    });
+
+    // 4. Si tenés el mini-carrito desplegable del header, lo refresca y lo muestra
+    if (window.actualizarMiniCartHeader) {
+      window.actualizarMiniCartHeader(true);
+    }
 });
   // // lógica de agregar al carrito
 

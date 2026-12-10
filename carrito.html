@@ -36,6 +36,7 @@
   <link rel="stylesheet" href="css/Main.css">
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
   <link href="css/cart-mobile.css" rel="stylesheet">
+  <link href="css/login-modal.css" rel="stylesheet">  
 </head>
 
 <body
@@ -507,7 +508,7 @@
 
                                 <div class="woocommerce-info" role="status">
                                    Por favor <a href="https://www.distribuidorapop.com.ar/mi-cuenta/">Inicia sesión</a> para obtener
-                                  un reembolso de <span class="woocommerce-Price-amount amount"><span
+                                  un reembolso de <span id="Discount" class="woocommerce-Price-amount amount"><span
                                       class="woocommerce-Price-currencySymbol">$</span>197</span> en este pedido..   </div>
 
                                 <table class="shop_table shop_table_responsive cart woocommerce-cart-form__contents"
@@ -626,133 +627,72 @@
                                     <tbody>
                                       <tr class="cart-subtotal">
                                         <th>Subtotal</th>
-                                        <td data-title="Subtotal"><span
-                                            class="woocommerce-Price-amount amount"><bdi><span
-                                                class="woocommerce-Price-currencySymbol"
-                                                translate="no">$</span>9,861</bdi></span></td>
+                                        <td data-title="Subtotal"><span 
+                                            id="subtotal" class="woocommerce-Price-amount amount"><bdi><span
+                                                 class="woocommerce-Price-currencySymbol"
+                                                >$</span>9,861</bdi></span></td>
                                       </tr>
 
 
 
-
-
                                       <tr class="woocommerce-shipping-totals shipping">
-                                        <th>Envío</th>
+                                        <th>Descuento por estar logueado</th>
                                         <td data-title="Envío">
                                           <ul id="shipping_method" class="woocommerce-shipping-methods">
                                             <li>
-                                              <input type="hidden" name="shipping_method[0]" data-index="0"
-                                                id="shipping_method_0_local_pickup27" value="local_pickup:27"
-                                                class="shipping_method"><label
+                                              <input type="hidden"  data-index="0"
+                                                class="shipping_method"><label id="login-discount" 
                                                 for="shipping_method_0_local_pickup27">Retiro por el local (2% de
                                                 Descuento)</label>
                                             </li>
                                           </ul>
-                                          <p class="woocommerce-shipping-destination">
-                                            <span
-                                              class="woocommerce-shipping-estimate-html e-checkout-message e-cart-content">Las
-                                              opciones de envío se actualizarán durante el pago.</span>
-                                          </p>
 
+                                        </td>
+                                      </tr>
 
-
-                                          <form class="woocommerce-shipping-calculator"
-                                            action="https://www.distribuidorapop.com.ar/carrito/" method="post">
-
-                                            <a href="#" class="shipping-calculator-button" aria-expanded="false"
-                                              aria-controls="shipping-calculator-form" role="button">Calcular envío</a>
-                                            <section class="shipping-calculator-form" id="shipping-calculator-form"
-                                              style="display:none;">
-
-                                              <p class="form-row form-row-wide validate-required"
-                                                id="calc_shipping_country_field">
-                                                <label for="calc_shipping_country">País / Región&nbsp;<span
-                                                    class="required" aria-hidden="true">*</span></label>
-                                                <select name="calc_shipping_country" id="calc_shipping_country"
-                                                  class="country_to_state country_select" rel="calc_shipping_state">
-                                                  <option value="default">Selecciona un país/región…</option>
-                                                  <option value="AR" selected="selected">Argentina</option>
-                                                </select>
-                                              </p>
-
-                                              <p class="form-row form-row-wide" id="calc_shipping_state_field"
-                                                data-o_class="form-row form-row-wide">
-                                                <span>
-                                                  <label for="calc_shipping_state">Región / Provincia&nbsp;<span
-                                                      class="optional">(opcional)</span></label>
-                                                  <select name="calc_shipping_state" class="state_select"
-                                                    id="calc_shipping_state">
-                                                    <option value="">Elige una opción…</option>
-                                                    <option value="C">Ciudad Autónoma de Buenos Aires</option>
-                                                    <option value="B">Buenos Aires</option>
-                                                    <option value="K">Catamarca</option>
-                                                    <option value="H">Chaco</option>
-                                                    <option value="U">Chubut</option>
-                                                    <option value="X">Córdoba</option>
-                                                    <option value="W">Corrientes</option>
-                                                    <option value="E">Entre Ríos</option>
-                                                    <option value="P">Formosa</option>
-                                                    <option value="Y">Jujuy</option>
-                                                    <option value="L">La Pampa</option>
-                                                    <option value="F">La Rioja</option>
-                                                    <option value="M">Mendoza</option>
-                                                    <option value="N">Misiones</option>
-                                                    <option value="Q">Neuquén</option>
-                                                    <option value="R">Río Negro</option>
-                                                    <option value="A">Salta</option>
-                                                    <option value="J">San Juan</option>
-                                                    <option value="D">San Luis</option>
-                                                    <option value="Z">Santa Cruz</option>
-                                                    <option value="S">Santa Fe</option>
-                                                    <option value="G">Santiago del Estero</option>
-                                                    <option value="V">Tierra del Fuego</option>
-                                                    <option value="T">Tucumán</option>
-                                                  </select>
-                                                </span>
-                                              </p>
-
-                                              <p class="form-row form-row-wide" id="calc_shipping_city_field"
-                                                data-o_class="form-row form-row-wide">
-                                                <label for="calc_shipping_city">Ciudad:&nbsp;<span
-                                                    class="optional">(opcional)</span></label>
-                                                <input type="text" class="input-text" value="" name="calc_shipping_city"
-                                                  id="calc_shipping_city">
-                                              </p>
-
-                                              <p class="form-row form-row-wide" id="calc_shipping_postcode_field"
-                                                data-o_class="form-row form-row-wide">
-                                                <label for="calc_shipping_postcode">Código postal:&nbsp;<span
-                                                    class="optional">(opcional)</span></label>
-                                                <input type="text" class="input-text" value=""
-                                                  name="calc_shipping_postcode" id="calc_shipping_postcode">
-                                              </p>
-
-                                              <p><button type="submit" name="calc_shipping" value="1"
-                                                  class="button">Actualizar</button></p>
-                                              <input type="hidden" id="woocommerce-shipping-calculator-nonce"
-                                                name="woocommerce-shipping-calculator-nonce" value="342b2aff85"><input
-                                                type="hidden" name="_wp_http_referer" value="/carrito/">
-                                            </section>
-                                          </form>
+                                      <tr class="woocommerce-shipping-totals shipping">
+                                        <th>Descuento por Envío</th>
+                                        <td data-title="Envío">
+                                          <ul id="shipping_method" class="woocommerce-shipping-methods">
+                                            <li>
+                                              <input type="hidden" data-index="0"
+                                               
+                                                class="shipping_method"><label  id="shipping-discount" 
+                                                for="shipping_method_0_local_pickup27">Retiro por el local (2% de
+                                                Descuento)</label>
+                                            </li>
+                                          </ul>
 
                                         </td>
                                       </tr>
 
 
 
-
-
-
                                       <tr class="order-total">
                                         <th>Total</th>
                                         <td data-title="Total"><strong><span
-                                              class="woocommerce-Price-amount amount"><bdi><span
+                                              id="total" class="woocommerce-Price-amount amount"><bdi><span
                                                   class="woocommerce-Price-currencySymbol"
-                                                  translate="no">$</span>9,861</bdi></span></strong> <br>
-                                          <div class="awdr-you-saved-text" style="color: green">Ahorro <span
-                                              class="woocommerce-Price-amount amount"><bdi><span
-                                                  class="woocommerce-Price-currencySymbol"
-                                                  translate="no">$</span>201</bdi></span></div>
+                                                  translate="no">$</span>9,861</bdi></span></strong> 
+                                                  <br>
+                                                  <br>
+                                                  <div class="awdr-you-saved-text" style="color: green">Ahorro Login <span
+                                                       class="woocommerce-Price-amount amount login-discount"><bdi><span
+                                                          class="woocommerce-Price-currencySymbol"
+                                                          translate="no">$</span>201</bdi></span>
+                                                  </div>
+                                                  <div class="awdr-you-saved-text" style="color: green">Ahorro Envio <span
+                                                       class="woocommerce-Price-amount amount shipping-discount"><bdi><span
+                                                           class="woocommerce-Price-currencySymbol"
+                                                          translate="no">$</span>201</bdi></span>
+                                                  </div>
+                                            <br>
+                                           <p class="woocommerce-shipping-destination">
+                                            <span
+                                              class="woocommerce-shipping-estimate-html e-checkout-message e-cart-content">
+                                              <br>*verificar de nuevo
+                                              el total que se podria actualizar durante el pago.</span>
+                                          </p>
                                         </td>
                                       </tr>
 
@@ -817,6 +757,10 @@
   <template id="tmpl-age-gate"></template>
 
 
+ <!-- el modal-->
+
+  <div id="loginModal"></div>
+
 
 
   <div id="spinner">
@@ -844,6 +788,18 @@
             document.getElementById("header").innerHTML = data;
           });
 
+        fetch("components/header-sub.html")
+          .then(res => res.text())
+          .then(data => {
+            document.getElementById("header-sub").innerHTML = data;
+          });
+
+        fetch("components/loginModal.html")
+          .then(res => res.text())
+          .then(data => {
+            document.getElementById("loginModal").innerHTML = data;
+          });
+
         fetch("components/footer.html")
           .then(res => res.text())
           .then(data => {
@@ -853,10 +809,10 @@
             bootstrapScript.src = "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js";
             bootstrapScript.onload = () => {
               const script = document.createElement("script");
-              script.src = "js/session.js";
+              script.src = "js/functions-carrito.js";
               script.onload = () => {
                 const script2 = document.createElement("script");
-                script2.src = "js/functions-general.js";
+                script2.src = "js/session.js";
                 script2.onload = () => {
                   document.head.insertAdjacentHTML("beforeend", `
                 <link rel="stylesheet" href="css/common-productos-sinfiltros.css">
@@ -880,7 +836,7 @@
                   
                 };
                 document.body.appendChild(script2);
-                DOMContentLoadedPOSTA_carrito();
+                DOMContentLoadedPOSTA(); 
               };
               document.body.appendChild(script);
             };
@@ -905,7 +861,6 @@
       //--<------------------- Leemos el archivo JSON de Celulares  -------------------------------------------------------
 
       console.log("✅ Productos renderizados con formato Woo");
-      EstadoTienda.actualizarVista();
     });
 
 
@@ -923,7 +878,9 @@
 
   </script>
 
-<script src="js/carrito.js" type="text/javascript"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/carrito-modal.js" type="text/javascript"></script>
+<script src="js/login-modal.js"></script>
 </body>
 
 

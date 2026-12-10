@@ -26631,10 +26631,6 @@ p.demo_store[data-position=bottom] {
   color: rgba(0, 0, 0, .75)
 }
 
-.woocommerce-js h2 {
-  margin-bottom: .7em
-}
-
 .woocommerce-js a.remove {
   position: relative;
   display: block;
