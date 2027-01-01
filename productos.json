@@ -30033,5 +30033,651 @@
       "sistema_operativo": "Hyper OS",
       "tamano_pantalla": "6,9 Pulgadas"
     }
+  },
+  {
+    "asin": "B0HDTPF2KD",
+    "titulo": "Samsung Galaxy A18 LTE, 128 GB, 4 GB de Memoria, Azul Claro",
+    "link": "https://www.amazon.es/dp/B0HDTPF2KD",
+    "imagen": "https://m.media-amazon.com/images/I/61DTcmZB5uL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados",
+      "Exclusivo en Amazon",
+      "Los más valorados"
+    ],
+    "badge_amazon": "Exclusivo en Amazon",
+    "rating": 4.4,
+    "cantidad_resenas": "(16)",
+    "marca": "Samsung",
+    "estilo": "",
+    "color": "Azul claro",
+    "tamano": "6,7 Pulgadas",
+    "acerca_de_este_producto": [
+      "DISEÑO FINO Y ELEGANTE: El Samsung Galaxy A18 LTE, de tan solo 7,7 mm de grosor y disponible en Negro, Plateado y Azul Claro, es un smartphone cómodo de sostener y llevar contigo para que lo utilices en el trabajo, los viajes y el día a día",
+      "MÁS MEMORIA CON RAM PLUS: Gracias a la memoria LPDDR5 mejorada y a RAM Plus, este móvil Samsung te ofrece más espacio para que disfrutes de tus series y juegos y cambies de una aplicación a otra con fluidez",
+      "CÁMARA TRIPLE: La gran angular de 50 MP, la ultra gran angular de 5 MP y la macro de 2 MP te permiten inmortalizar tu día a día, sacarte fotos con tus amigos o compartir tus primeros planos en redes sociales con todo lujo de detalles",
+      "SISTEMA OPERATIVO ACTUALIZADO: Diseñado para durar, el Galaxy A18 LTE ofrece hasta 6 actualizaciones de SO y 6 años de actualizaciones de seguridad, manteniendo tu teléfono protegido, eficiente y actualizado durante más tiempo.",
+      "COMPARTE ARCHIVOS AL INSTANTE: Envía fotos, vídeos y archivos al instante con Quick Share y utiliza Smart Switch para transferir tus fotos, contactos y aplicaciones desde iOS en cuestión de minutos",
+      "GARANTÍA AMPLIADA EXCLUSIVA EN AMAZON: Garantía de Samsung 3 años más 1 año adicional de garantía ampliada"
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Entrega por 16,99 € el martes, 12 de enero. Ver detalles",
+      "costo_envio": "16,99 €",
+      "dias_estimados_argentina": "Entrega por 16,99 € el martes, 12 de enero"
+    },
+    "precio": "€ 197,34",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 197.34,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "128 GB",
+      "anio": "4 GB",
+      "estado": "Nuevo",
+      "sistema_operativo": "Android",
+      "tamano_pantalla": "6,7 Pulgadas"
+    }
+  },
+  {
+    "asin": "B0F7HKM9RC",
+    "titulo": "realme 14X 5G Smartphone 8+256GB, Black",
+    "link": "https://www.amazon.es/dp/B0F7HKM9RC",
+    "imagen": "https://m.media-amazon.com/images/I/61SwkKJEhBL._AC_SL1080_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.1,
+    "cantidad_resenas": "(3,8 mil)",
+    "marca": "‎ realme",
+    "estilo": "",
+    "color": "Black",
+    "tamano": "8+256GB",
+    "acerca_de_este_producto": [
+      "Pantalla con Modo Visual Comfort: La pantalla admite una tasa de refresco de hasta 120Hz para una experiencia visual fluida. Con 10 modos de protección visual, cuida la salud ocular durante todo el día",
+      "Batería de Larga Duración: La batería de 5000mAh ofrece autonomía para todo el día, ideal para viajes o cargas de trabajo pesadas",
+      "Cámara IA: Las fotos mejoradas por IA de 80MP conservan los detalles más finos en escenas complejas como arquitectura y paisajes. Ofrecen una experiencia fotográfica confiable y competente en cualquier hora del día",
+      "Procesador Octa-Core Potente: Con el chipset Dimensity 6300 5G, este avanzado CPU de 6nm ofrece un rendimiento ultrarrápido con velocidades de hasta 2.4GHz, asegurando una eficiencia computacional superior y optimización energética",
+      "Resistencia a Impactos de Grado Militar: El dispositivo cuenta con protección avanzada ArmorShell y ha superado las pruebas de resistencia a impactos de grado militar, brindándote una protección excepcional contra caídas. Resistencia al agua y polvo IP69"
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": ""
+    },
+    "precio": "Consultar precio",
+    "precio_mas_caro": "",
+    "precio_numerico": 0,
+    "precio_mas_caro_numerico": 0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "8+256GB",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 16,57 x 7,62 x 0,79 cm; 300 g"
+    }
+  },
+  {
+    "asin": "B0HJXY3XRZ",
+    "titulo": "Blackview Wave 7C Teléfono Móvil Android 16, 16GB+128GB/2TB TF, 32MP+13MP",
+    "link": "https://www.amazon.es/dp/B0HJXY3XRZ",
+    "imagen": "https://m.media-amazon.com/images/I/71Bnjz7HB3L._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.0,
+    "cantidad_resenas": "(42)",
+    "marca": "Blackview",
+    "estilo": "",
+    "color": "Negro",
+    "tamano": "6,56 Pulgadas",
+    "acerca_de_este_producto": [
+      "【Último Android 16 con DokeOS 5.0 – Fluido, Seguro y Eficiente】 El Blackview Wave 7C smartphone combina rendimiento, autonomía y diseño moderno. Equipado con el nuevo sistema operativo Android 16 y la interfaz DokeOS 5.0, este teléfono móvil ofrece un funcionamiento fluido, mayor protección de la privacidad y una mejor compatibilidad con las aplicaciones. Tanto si juegas, ves vídeos en streaming o realizas tareas cotidianas, este móvil barato proporciona una experiencia estable, eficiente y rápida en todo momento.",
+      "【16 GB RAM + 128 GB ROM + Ampliación hasta 2 TB】 Gracias a sus 16 GB de RAM (4 GB + 12 GB de RAM virtual) y su procesador de cuatro núcleos, el Blackview Wave 7C móvil permite realizar varias tareas a la vez y cambiar fácilmente entre aplicaciones. Sus 128 GB de almacenamiento interno ofrecen espacio para guardar fotos, vídeos, documentos y aplicaciones esenciales. Además, este smartphone admite tarjetas TF/microSD de hasta 2 TB para ampliar la capacidad de almacenamiento y conservar todos tus archivos favoritos.",
+      "【Cámara Trasera de 32 MP + Cámara Frontal de 13 MP – Captura Cada Detalle】 El Blackview Wave 7C teléfono móvil incorpora una cámara trasera de 32 MP que permite capturar fotografías nítidas, detalladas y con colores vivos. Gracias a la función Live Photo, podrás guardar también los instantes anteriores y posteriores a cada fotografía, dando vida a tus recuerdos. La cámara frontal de 13 MP ofrece selfies claros y videollamadas de calidad. Este móvil es ideal para fotografiar momentos especiales y compartir tus mejores recuerdos en redes sociales.",
+      "【Pantalla HD+ de 6,56 Pulgadas – Experiencia Visual Inmersiva】 El Blackview Wave 7C smartphone cuenta con una amplia pantalla HD+ de 6,56 pulgadas que ofrece imágenes claras y colores vivos. Perfecta para ver películas, jugar o navegar por redes sociales, proporciona una experiencia visual cómoda y envolvente. Con un grosor de solo 8,85 mm y un peso de 200 g, este móvil barato combina un diseño elegante con un agarre cómodo para el uso diario. Dimensiones: 165,3 × 76,7 × 8,85 mm.",
+      "【Batería de 5000 mAh – Autonomía para Todo el Día】 Equipado con una potente batería de 5000 mAh, el Blackview Wave 7C teléfono móvil te acompaña durante toda la jornada. Disfruta de hasta 36 horas de reproducción de música, 18 horas de llamadas y 7 horas de reproducción de vídeo, reduciendo la necesidad de recargar constantemente. Además, la función OTG permite conectar dispositivos externos compatibles. Una opción ideal para quienes buscan móviles baratos con buena autonomía y funciones prácticas para el día a día.",
+      "【Funda Protectora Transparente de TPU Incluida – Protección Diaria】 El Blackview Wave 7C movil barato incluye una funda protectora transparente de TPU que ayuda a reducir los arañazos y el desgaste cotidiano sin ocultar el diseño original del teléfono. Fabricada con un material ligero y flexible, es fácil de colocar y proporciona un agarre cómodo y seguro. Esta funda protege tu smartphone sin añadir volumen innecesario, ofreciendo una solución práctica para mantenerlo en buenas condiciones durante el uso diario.",
+      "【4G LTE Dual SIM y Triple Ranura – Funciones Completas】 El Blackview Wave 7C teléfono móvil admite conectividad 4G LTE y dispone de tres ranuras independientes para 2 tarjetas Nano SIM y 1 tarjeta TF, lo que permite utilizar dos operadores simultáneamente y ampliar el almacenamiento. El reconocimiento facial facilita un desbloqueo rápido y cómodo, mientras que la conexión de auriculares de 3,5 mm permite utilizar auriculares con cable. Además, el WiFi de 5 GHz y los sistemas GPS, GLONASS y Galileo ofrecen conexiones rápidas y una navegación fiable. Una opción versátil entre los teléfonos móviles para el uso diario."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": ""
+    },
+    "precio": "Consultar precio",
+    "precio_mas_caro": "",
+    "precio_numerico": 0,
+    "precio_mas_caro_numerico": 0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "128 GB",
+      "anio": "16 GB",
+      "estado": "Nuevo",
+      "sistema_operativo": "Android 16",
+      "tamano_pantalla": "6,56 Pulgadas"
+    }
+  },
+  {
+    "asin": "B0GY4JQKDJ",
+    "titulo": "Smartphone realme P4X 4G, 4GB+256GB, Pantalla LCD 120Hz 6,8\", Batería Titan 7500mAh, Carga rápida 45W, Carga inversa 6W, Antichoque MIL-STD 810H, IP64, Sistema Next IA, Blanco Rally (Sin Cargador)",
+    "link": "https://www.amazon.es/dp/B0GY4JQKDJ",
+    "imagen": "https://m.media-amazon.com/images/I/71YSVWP55AL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados",
+      "Exclusivo en Amazon"
+    ],
+    "badge_amazon": "Exclusivo en Amazon",
+    "rating": 3.8,
+    "cantidad_resenas": "(27)",
+    "marca": "‎ realme",
+    "estilo": "",
+    "color": "Blanco",
+    "tamano": "‎ 17,7 x 9 x 3,8 cm; 390 g",
+    "acerca_de_este_producto": [
+      "Batería Titan 7500mAh & Carga rápida 45W : Admite carga inversa 6W, protección de batería 7 años, más de 1600 ciclos, rango -20℃~53℃ para autonomía todo el día.",
+      "Durabilidad ArmorShell grado militar : Certificado antichoque MIL-STD 810H, IP64 antipolvo impermeable, protección caída 2m y estructura reforzada contra daños diarios.",
+      "Pantalla LCD 120Hz 6,8\" ultra brillante : 900nits brillo máximo, atenuación DC protección ocular, táctil manos mojadas 2.0 y volumen ultra para visión exterior clara.",
+      "Rendimiento fluido 48 meses : Sistema de enfriamiento grafito 10000mm², AI Gaming Partner optimiza fps y multitarea para fluidez estable sin retrasos.",
+      "Funciones Next IA todo escenario : Cámara 50MP IA, modo exterior IA, recorte de imagen IA, Mini Cápsula y realme UI 16 para fotografía y juegos."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Entrega por 13,93 € el jueves, 4 de febrero. Ver detalles Entrega más rápida el martes, 12 de enero. Ver detalles",
+      "costo_envio": "13,93 €",
+      "dias_estimados_argentina": "Entrega por 13,93 € el jueves, 4 de febrero"
+    },
+    "precio": "€ 157,02",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 157.02,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 17,7 x 9 x 3,8 cm; 390 g"
+    }
+  },
+  {
+    "asin": "B0H36MJL1V",
+    "titulo": "Nothing Phone (4b), Smartphone Android, Pantalla AMOLED de 6,77\" y 120 Hz",
+    "link": "https://www.amazon.es/dp/B0H36MJL1V",
+    "imagen": "https://m.media-amazon.com/images/I/71irsQfSUiL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados",
+      "Los más valorados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.6,
+    "cantidad_resenas": "(109)",
+    "marca": "‎ Nothing",
+    "estilo": "Phone(4b)",
+    "color": "White",
+    "tamano": "8+128GB",
+    "acerca_de_este_producto": [
+      "Captura mejores imágenes: La cámara principal de 50 MP con estabilización óptica de imagen (OIS) captura fotografías nítidas y vídeos 4K fluidos. TrueLens Engine 4 utiliza inteligencia artificial para optimizar automáticamente el color, la iluminación y los retratos. La cámara ultra gran angular de 8 MP amplía el campo de visión, mientras que la cámara frontal de 16 MP ofrece selfies y videollamadas de alta calidad.",
+      "Pantalla Super AMOLED inmersiva: La pantalla Super AMOLED de 6,77 pulgadas con frecuencia de actualización adaptativa de 120 Hz y tecnología LTPS ofrece imágenes brillantes, fluidas y con gran capacidad de respuesta. El sensor óptico de huellas integrado en la pantalla permite un desbloqueo rápido. Con hasta 2.000 nits de brillo máximo y una frecuencia de muestreo táctil de 1.000 Hz, disfrutarás de una excelente visibilidad y una respuesta táctil precisa, incluso al jugar.",
+      "Hasta 46 horas de batería: La batería de 5200 mAh proporciona hasta 46 horas de llamadas, 35 horas de reproducción de música o hasta 18 horas de uso mixto. La carga rápida de 33 W recarga la batería del 0 al 100 % en solo 80 minutos.",
+      "Nothing OS 4.1 basado en Android 16: Disfruta del nuevo efecto de profundidad en la pantalla de bloqueo, más opciones de personalización, ajustes rápidos rediseñados y animaciones más fluidas. Essential Voice convierte la voz en texto listo para enviar y Essential Space organiza automáticamente notas, capturas de pantalla y notas de voz. El Snapdragon 6 Gen 4 ofrece hasta un 240 % más de rendimiento en IA y un 25 % más de rendimiento gráfico. El sistema de refrigeración por cámara de vapor garantiza un rendimiento estable.",
+      "Diseño Unibody con Glyph Bar: El resistente diseño unibody, la protección IP64 frente al polvo y las salpicaduras y los altavoces estéreo ofrecen durabilidad y sonido envolvente. La Glyph Bar muestra notificaciones y actualizaciones de entregas mediante patrones luminosos para mantenerte informado sin necesidad de mirar constantemente la pantalla."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Este producto no puede enviarse a la dirección de envío que has indicado. Elige otra dirección de envío.",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": "Este producto no puede enviarse a la dirección de envío que has indicado. Elige otra dirección de envío."
+    },
+    "precio": "€ 271,90",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 271.9,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "8+128GB",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 18,1 x 9,4 x 3,7 cm; 210 g"
+    }
+  },
+  {
+    "asin": "B0CVJ8716B",
+    "titulo": "Apple iPhone 15 (128 GB) - Amarillo (Reacondicionado)",
+    "link": "https://www.amazon.es/dp/B0CVJ8716B",
+    "imagen": "https://m.media-amazon.com/images/I/716wjBy-EvL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 3.7,
+    "cantidad_resenas": "(3,8 mil)",
+    "marca": "‎ Apple",
+    "estilo": "",
+    "color": "Amarillo",
+    "tamano": "‎ 0,78 x 7,16 x 14,76 cm; 320 g",
+    "acerca_de_este_producto": [
+      "Este producto usado no está certificado por Apple pero ha sido inspeccionado, probado y limpiado profesionalmente por vendedores calificados de Amazon.",
+      "Sin señales de daños cosméticos (arañazos, golpes, etc.). Visible cuando el producto está a 30 cm de distancia.",
+      "Este producto tendrá una batería con una capacidad de más del 80% en comparación con la nueva.",
+      "El accesorio no es original, pero es compatible y totalmente funcional El producto se puede entregar en una caja genérica.",
+      "Este artículo es adecuado para un cambio o reembolso dentro de 1 año después de recibirlo si no se ve como nuevo o funciona como se esperaba."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Este producto no puede enviarse a la dirección de envío que has indicado. Elige otra dirección de envío.",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": "Este producto no puede enviarse a la dirección de envío que has indicado. Elige otra dirección de envío."
+    },
+    "precio": "€ 459,46",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 459.46,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 0,78 x 7,16 x 14,76 cm; 320 g"
+    }
+  },
+  {
+    "asin": "B0GR5ZBN8Z",
+    "titulo": "Samsung Galaxy A57 256GB Smartphone 5G Android 16 8GB RAM AI Display 6.7\" Super AMOLED Fotocamera 50MP 5.000 mAh (Gris)",
+    "link": "https://www.amazon.es/dp/B0GR5ZBN8Z",
+    "imagen": "https://m.media-amazon.com/images/I/51SV5QBSCeL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados",
+      "Los más valorados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.5,
+    "cantidad_resenas": "(271)",
+    "marca": "‎ Samsung",
+    "estilo": "",
+    "color": "Gray",
+    "tamano": "‎ 8 x 17 x 4 cm; 300 g",
+    "acerca_de_este_producto": [
+      "SAMSUNG A576 GALAXY A57 5G (6.7'' - 8/256GB) GREY"
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": ""
+    },
+    "precio": "€ 314,04",
+    "precio_mas_caro": "€ 314,04",
+    "precio_numerico": 314.04,
+    "precio_mas_caro_numerico": 314.04,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 8 x 17 x 4 cm; 300 g"
+    }
+  },
+  {
+    "asin": "B0H62DS4LY",
+    "titulo": "Google Pixel 11 Pro XL – Smartphone Android Libre - Gris Niebla, 512GB",
+    "link": "https://www.amazon.es/dp/B0H62DS4LY",
+    "imagen": "https://m.media-amazon.com/images/I/8107KI+EFbL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados",
+      "Los más valorados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.4,
+    "cantidad_resenas": "(250)",
+    "marca": "‎ Google",
+    "estilo": "Pixel 11 Pro XL",
+    "color": "Gris niebla",
+    "tamano": "512GB",
+    "acerca_de_este_producto": [
+      "Gemini Intelligence. Logra más, sin esfuerzo extra.",
+      "Magic Capture inmortaliza el momento mientras lo vives.",
+      "Google Pixel inmortaliza el momento mientras lo estás viviendo.",
+      "Mantente al tanto sin mirar la pantalla con HiLight.",
+      "El teléfono diseñado pensando en tu privacidad.",
+      "Mejoras increíbles en la cámara. Consigue el nivel de detalle que necesitas con dos cámaras mejoradas."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Entrega por 14,31 € entre el 19 de enero - 16 de febrero Entrega más rápida entre el 15 - 22 de enero",
+      "costo_envio": "14,31 €",
+      "dias_estimados_argentina": "Entrega por 14,31 € entre el 19 de enero - 16 de febrero"
+    },
+    "precio": "€ 314,04",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 314.04,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "512GB",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 16,27 x 7,65 x 0,85 cm; 229 g"
+    }
+  },
+  {
+    "asin": "B0DYPCDLV1",
+    "titulo": "SPC Talk 2 GO - Teléfono móvil básico, Display 1,8\", Volumen Alto, Compacto",
+    "link": "https://www.amazon.es/dp/B0DYPCDLV1",
+    "imagen": "https://m.media-amazon.com/images/I/51Ur1Ar2z4L._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 3.8,
+    "cantidad_resenas": "(103)",
+    "marca": "‎ SPC",
+    "estilo": "",
+    "color": "",
+    "tamano": "",
+    "acerca_de_este_producto": [
+      "| UN TELÉFONO DE LOS DE SIEMPRE | SPC TALK 2 GO es el móvil perfecto para quienes buscan un dispositivo práctico y sin complicaciones. Su teclado físico de gran tamaño, su pantalla a color de 1,8” y su menú fácil y sencillo, ofrecen una navegación rápida e intuitiva.",
+      "| SIEMPRE LO ESCUCHARÁS: TIMBRE EXTRA POTENTE DE 103dB | No importa dónde estés, sus más de 100dB de timbre garantizan que no perderás ninguna llamada, incluso en fábricas o entornos ruidosos. Es perfecto para quienes necesitan estar localizables en todo momento.",
+      "| BATERÍA PARA DÍAS Y CARGA USB-C MÁS CÓMODA | Con una batería de 1000mAh, TALK 2 GO ofrece hasta 19 días de batería en uso estándar y 14 horas de conversación para evitar que te preocupes por la carga. Además, su conector USB-C reversible facilita la carga, eliminando el problema de colocar el cable en la dirección correcta.",
+      "| FUNCIONES PRÁCTICAS PARA TU DÍA A DÍA | No solo es un teléfono para llamar: su función manos libres, su cámara trasera que permite capturar momentos importantes, la linterna integrada que se activa fácilmente manteniendo pulsado el botón ‘0’, y la radio FM que funciona sin necesidad de auriculares.",
+      "| DISEÑO ULTRACOMPACTO PARA LLEVARLO SIEMPRE ENCIMA | Con solo 74 gramos y dimensiones reducidas (116,5 x 48,5 x 15 mm), es tan ligero y discreto que apenas notarás que lo llevas. Cabe en cualquier bolsillo y su opción de colgante te permite tenerlo siempre accesible, ya sea en el trabajo o en tu día a día."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": ""
+    },
+    "precio": "Consultar precio",
+    "precio_mas_caro": "",
+    "precio_numerico": 0,
+    "precio_mas_caro_numerico": 0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": ""
+    }
+  },
+  {
+    "asin": "B0FH2G78QM",
+    "titulo": "SPC Harmony 2 - Teléfono móvil para Mayores, Teclas Muy Grandes, 4G, Negro",
+    "link": "https://www.amazon.es/dp/B0FH2G78QM",
+    "imagen": "https://m.media-amazon.com/images/I/61MWkC1aQ2L._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.0,
+    "cantidad_resenas": "(181)",
+    "marca": "‎ SPC",
+    "estilo": "",
+    "color": "Negro",
+    "tamano": "‎ 15,3 x 8,9 x 7,1 cm; 240 g",
+    "acerca_de_este_producto": [
+      "| DOS PANTALLAS QUE SE VEN Y SE PROTEGEN | SPC HARMONY 2 incorpora una pantalla principal de 2,8” y otra exterior de 1,77”, ambas con cristal antirrayaduras de gran dureza. Así, las personas mayores pueden consultar la hora o ver llamadas entrantes sin abrir el móvil, con la tranquilidad de que ambas pantallas resisten golpes y arañazos del uso diario.",
+      "| TECLAS XL QUE HABLAN Y LLAMADAS DIRECTAS | Las teclas grandes, retroiluminadas y con función parlante permiten marcar sin errores: al pulsarlas, el teléfono lee en voz alta cada número. Además, incluye 3 memorias directas y acceso rápido a 8 contactos con foto para facilitar llamadas rápidas a familiares o personas de confianza.",
+      "| ESCUCHA CLARA Y FUERTE, CON O SIN AUDÍFONOS | Con volumen de timbre de hasta 104 dB y compatibilidad con audífonos (HAC), hablar y escuchar se vuelve cómodo, nítido y sin esfuerzo. Pensado para quienes necesitan apoyo auditivo, este móvil se adapta a sus necesidades sin renunciar a la calidad en las llamadas.",
+      "| UN TOQUE PARA PEDIR AYUDA O COMPARTIR DATOS MÉDICOS | El botón SOS activa automáticamente una cadena de llamadas a 5 contactos de emergencia. Y con solo una tecla, se accede al perfil ACE (Assistant & Care Emergency), donde se almacenan datos médicos clave como grupo sanguíneo, edad o contacto de emergencia de quien lleva el teléfono encima. Seguridad real, pensada para momentos que pueden ser críticos.",
+      "| CONFIGÚRALO A DISTANCIA DESDE TU SMARTPHONE | La Configuración Remota desde la aplicación SPC Care permite ayudar a la persona mayor sin tener el móvil en tus manos. Desde tu smartphone puedes gestionar el botón SOS y sus contactos de emergencia, añadir contactos a la agenda o a las memorias rápidas y subir al máximo el volumen de timbre, auricular y manos libres. Solo tienes que seleccionar el ajuste en SPC Care y la app enviará automáticamente al SPC HARMONY 2 el SMS necesario para aplicar el cambio."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": ""
+    },
+    "precio": "€ 145,67",
+    "precio_mas_caro": "€ 145,67",
+    "precio_numerico": 145.67,
+    "precio_mas_caro_numerico": 145.67,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 15,3 x 8,9 x 7,1 cm; 240 g"
+    }
+  },
+  {
+    "asin": "B0HTF1PM3V",
+    "titulo": "Teléfono móvil desbloqueado 4G, pantalla InCell HD de 6.6 pulgadas, 4 GB de RAM + 32 GB ROM, 256 GB TF ampliable, MTK6739, cámaras de 16 MP/13 MP, Android 12, reconocimiento facial",
+    "link": "https://www.amazon.es/dp/B0HTF1PM3V",
+    "imagen": "https://m.media-amazon.com/images/I/61VA7jFgTHL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 0.0,
+    "cantidad_resenas": "",
+    "marca": "TlkTls",
+    "estilo": "",
+    "color": "blanco",
+    "tamano": "6,6 Pulgadas",
+    "acerca_de_este_producto": [
+      "Piérdete en imágenes nítidas en la pantalla InCell HD de 6.6 pulgadas. Los colores se representan de forma natural y las entradas táctiles se registran al instante, encajando perfectamente en tu rutina diaria. Puedes desplazarte por las redes sociales, ver tus programas favoritos o saltar a videollamadas sin forzar los ojos, incluso durante horas de uso casual.",
+      "El rendimiento diario fiable proviene del chip MTK6739 de cuatro núcleos emparejado con Android 12. Este teléfono 4G desbloqueado mantiene tus chats, llamadas y aplicaciones ligeras funcionando constantemente. El reconocimiento facial añade una práctica capa de seguridad, lo que te permite acceder a tu dispositivo rápidamente cuando lo necesites.",
+      "Gestiona tu almacenamiento y conexiones como prefieras. La memoria RAM integrada de 4 GB y 32 GB de almacenamiento se pueden aumentar hasta 256 GB con una tarjeta TF. Su diseño de tarjeta triple te permite ejecutar dos líneas Nano SIM y una tarjeta de memoria a la vez, por lo que nunca tendrás que elegir entre doble modo de espera y espacio adicional para archivos.",
+      "Conserva los momentos cotidianos con su versátil configuración de cámara. El sensor trasero de 16 MP captura instantáneas claras de paisajes y reuniones, mientras que la lente frontal de 13 MP funciona muy bien para videollamadas y autorretratos. Es un práctico compañero para compartir actualizaciones de vida con tus contactos dondequiera que viajes.",
+      "Cuenta con una potencia duradera y extras pensados fuera de la caja. Una batería de 5000 mAh soporta el uso durante todo el día, compatible con una cómoda carga tipo C y compatibilidad OTG. Cada paquete viene completamente equipado: teléfono, adaptador de carga, cable tipo C, auriculares, protector de pantalla, funda protectora, pin de expulsión SIM y manual en inglés, listo para una configuración inmediata."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": ""
+    },
+    "precio": "Consultar precio",
+    "precio_mas_caro": "",
+    "precio_numerico": 0,
+    "precio_mas_caro_numerico": 0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "256 GB",
+      "anio": "4 GB",
+      "estado": "Nuevo",
+      "sistema_operativo": "Android 12.0",
+      "tamano_pantalla": "6,6 Pulgadas"
+    }
+  },
+  {
+    "asin": "B08JQNTD5Z",
+    "titulo": "OPPO A53 - Smartphone 64GB, 4GB RAM, Dual SIM, Carga rápida 18W - Verde claro",
+    "link": "https://www.amazon.es/dp/B08JQNTD5Z",
+    "imagen": "https://m.media-amazon.com/images/I/718ISQ6K78L._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados",
+      "Los más valorados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.5,
+    "cantidad_resenas": "(810)",
+    "marca": "‎ No",
+    "estilo": "",
+    "color": "Crema de menta",
+    "tamano": "‎ 0,84 x 7,51 x 16,39 cm; 500 g",
+    "acerca_de_este_producto": [
+      "Triple Cámara, siendo la cámara principal de 13MP, una cámara de profundidad de 2MP, y cámara lente macro de 2MP. Gracías a esta combinación serás casi un fotografo profesional. Además, saca el retrato perfecto gracias al Efecto Bokeh natural, y obten fotos muy reales con el Modo Dazzle Color.",
+      "Batería de alta capacidad de 5000 mAh, combinada con carga rápida de 18W. El Smartphone OPPO A53 se recargará en muy poco tiempo y estará listo para todo, en cualquier situación",
+      "Este Smartphone cuenta con el Procesador Qualcomm Snapdragon Octa-core, 64 GB ampliable hasta 256GB. Dile adíos a la lentitud y a las interrupciones innecesarias.",
+      "Neo-Display de 90HZ. Pantalla ultrafluida. Gracias a La tasa de refresco ultrárapida de 90 Hz permite ver tus videos y jugar con una pantalla ultrafluida.",
+      "Audio 3D Potente. Sistema de altavoces duales estéro dual. Optimización automática de audio de Dirac."
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Entrega por 20,90 € el jueves, 14 de enero. Ver detalles",
+      "costo_envio": "20,90 €",
+      "dias_estimados_argentina": "Entrega por 20,90 € el jueves, 14 de enero"
+    },
+    "precio": "€ 142,17",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 142.17,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 0,84 x 7,51 x 16,39 cm; 500 g"
+    }
+  },
+  {
+    "asin": "B0GKGHHVK3",
+    "titulo": "Panasonic KX-TF600 Teléfono 4G Fácil, Llamadas Volte Claras, 290 Horas en Espera, Carga Rápida USB-C, Pantalla 2,8\", Bluetooth, Linterna LED, Resistente IP44, Teclas Iluminadas, Rojo",
+    "link": "https://www.amazon.es/dp/B0GKGHHVK3",
+    "imagen": "https://m.media-amazon.com/images/I/71dzyyDyXvL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 3.6,
+    "cantidad_resenas": "(102)",
+    "marca": "‎ Panasonic",
+    "estilo": "",
+    "color": "Rojo",
+    "tamano": "‎ 10 x 8 x 4 cm; 300 g",
+    "acerca_de_este_producto": [
+      "BATERÍA EXCEPCIONAL DE 16 DÍAS: Mantente conectado por más tiempo con hasta 290 horas en espera o 6 horas de conversación, perfecto para viajes y uso diario sin interrupciones constantes de carga *Realizar llamadas vía VoLTE mejora la calidad de las llamadas, aunque puede aumentar el consumo de batería",
+      "LLAMADAS VoLTE CRISTALINAS: Experimenta calidad de voz superior incluso en entornos ruidosos con tecnología 4G VoLTE, garantizando cada conversación nítida y clara en redes 4G confiables",
+      "CARGA RÁPIDA USB-C MODERNA: Carga universal conveniente con el cable USB-C incluido significa recargas rápidas y compatibilidad con tus cargadores modernos existentes para un uso sin complicaciones *El cable USB-C está incluido, pero el adaptador de corriente no",
+      "RESISTENTE POLVO Y AGUA IP44: Resistente para aventuras, talleres, playa o actividades al aire libre, con protección certificada contra polvo y salpicaduras para durabilidad confiable",
+      "PANTALLA GRANDE FÁCIL DE USAR: Navega sin esfuerzo con la pantalla a color de 2,8 pulgadas y teclas iluminadas que brillan con poca luz, haciendo llamadas y mensajes simples incluso en la oscuridad",
+      "BLUETOOTH Y FUNCIONES PRÁCTICAS: Auriculares inalámbricos Bluetooth 5.0, linterna LED para emergencias, 3 alarmas, más de 2000 contactos en este teléfono compatible con audífonos"
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": ""
+    },
+    "precio": "Consultar precio",
+    "precio_mas_caro": "",
+    "precio_numerico": 0,
+    "precio_mas_caro_numerico": 0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 10 x 8 x 4 cm; 300 g"
+    }
+  },
+  {
+    "asin": "B09RQY3R2X",
+    "titulo": "Nokia G21 - Smartphone 64GB, 4GB RAM, Dual Sim, Blue",
+    "link": "https://www.amazon.es/dp/B09RQY3R2X",
+    "imagen": "https://m.media-amazon.com/images/I/61+kVErzxRL._AC_SL1500_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 3.9,
+    "cantidad_resenas": "(745)",
+    "marca": "‎ Nokia",
+    "estilo": "",
+    "color": "Blue",
+    "tamano": "‎ 16,4 x 7,6 x 0,85 cm; 190 g",
+    "acerca_de_este_producto": [
+      "Pantalla: 6.5\", 720 x 1600 pixels",
+      "Procesador: Unisoc T606 1.6GHz",
+      "Cámara: Triple, 50MP+2MP+2MP",
+      "Batería: 5050 mAh"
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Entrega por 0,21 € entre el 24 - 25 de febrero. Ver detalles",
+      "costo_envio": "0,21 €",
+      "dias_estimados_argentina": "Entrega por 0,21 € entre el 24 - 25 de febrero"
+    },
+    "precio": "€ 295,00",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 295.0,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 16,4 x 7,6 x 0,85 cm; 190 g"
+    }
+  },
+  {
+    "asin": "B0B62X6Q6Y",
+    "titulo": "Sony Xperia 10 IV 5G - Smartphone 128GB, 6GB RAM, Dual Sim, Black",
+    "link": "https://www.amazon.es/dp/B0B62X6Q6Y",
+    "imagen": "https://m.media-amazon.com/images/I/41mkNkiUElL._AC_SL1177_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.0,
+    "cantidad_resenas": "(41)",
+    "marca": "‎ Sony",
+    "estilo": "",
+    "color": "",
+    "tamano": "‎ 18,9 x 9,3 x 2,7 cm; 160 g",
+    "acerca_de_este_producto": [
+      "Pantalla: 6\", 1080 x 2520 pixels",
+      "Procesador: Snapdragon 695 2.2GHz",
+      "Cámara: Triple, 12MP+8MP+8MP",
+      "OS: Android 12"
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Este producto no puede enviarse a la dirección de envío que has indicado. Elige otra dirección de envío.",
+      "costo_envio": "Sin envío directo / Consultar",
+      "dias_estimados_argentina": "Este producto no puede enviarse a la dirección de envío que has indicado. Elige otra dirección de envío."
+    },
+    "precio": "€ 255,00",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 255.0,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "",
+      "anio": "",
+      "estado": "Nuevo",
+      "sistema_operativo": "",
+      "tamano_pantalla": "‎ 18,9 x 9,3 x 2,7 cm; 160 g"
+    }
+  },
+  {
+    "asin": "B0BWJXTRY6",
+    "titulo": "Redmi Note 12-120Hz Pantalla AMOLED, procesador Snapdragon®, 33W 5000mAh, 4+128GB, Mint Green",
+    "link": "https://www.amazon.es/dp/B0BWJXTRY6",
+    "imagen": "https://m.media-amazon.com/images/I/51nLVYV3UQL._AC_SL1001_.jpg",
+    "secciones": [
+      "Resultados"
+    ],
+    "badge_amazon": "",
+    "rating": 4.3,
+    "cantidad_resenas": "(374)",
+    "marca": "Xiaomi",
+    "estilo": "",
+    "color": "Mint Green",
+    "tamano": "6,7 Pulgadas",
+    "acerca_de_este_producto": [
+      "Pantalla AMOLED de 120Hz suave y vívida",
+      "5000mAh batería de larga duración",
+      "Carga rápida de 33W",
+      "Potente procesador Snapdragon",
+      "Cámara triple de 50MP AI"
+    ],
+    "entrega": {
+      "codigo_postal": "1828",
+      "detalle_completo": "Entrega por 20,90 € el miércoles, 20 de enero. Ver detalles",
+      "costo_envio": "20,90 €",
+      "dias_estimados_argentina": "Entrega por 20,90 € el miércoles, 20 de enero"
+    },
+    "precio": "€ 158,74",
+    "precio_mas_caro": "€ 1.327,00",
+    "precio_numerico": 158.74,
+    "precio_mas_caro_numerico": 1327.0,
+    "especificaciones": {
+      "capacidad_almacenamiento": "128 GB",
+      "anio": "6,7 Pulgadas",
+      "estado": "Nuevo",
+      "sistema_operativo": "MIUI 14",
+      "tamano_pantalla": "6,7 Pulgadas"
+    }
   }
 ]
